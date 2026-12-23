@@ -138,7 +138,7 @@ while true; do
 				}
 
 				#now we actually install the stuff, using latest known firmware
-				b43_firmware_url="https://web.archive.org/web/20150117040036/http://www.lwfinger.com/b43-firmware/broadcom-wl-6.30.163.46.tar.bz2"
+				b43_firmware_url="https://github.com/minios-linux/b43-firmware/releases/download/b43-firmware/broadcom-wl-6.30.163.46.tar.bz2"
 				b43_firmware_sha256="a07c3b6b277833c7dbe61daa511f908cd66c5e2763eb7a0859abc36cd9335c2d"
 				b43_tmpdir=$(mktemp -d)
 
